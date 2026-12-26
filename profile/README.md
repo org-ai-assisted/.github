@@ -47,7 +47,7 @@ Longer writeup: https://org-ai-assisted.github.io
     [`onion-grater-bugs`](https://github.com/org-ai-assisted/onion-grater-bugs),
     [`qemu-x86_64-aes-gcm-miscompile-ppc64el`](https://github.com/org-ai-assisted/qemu-x86_64-aes-gcm-miscompile-ppc64el).
   - [`Git-Mediawiki`](https://github.com/org-ai-assisted/Git-Mediawiki) -- a
-    patched fork.
+    patched fork (archived, no longer maintained).
 
 ## References
 
