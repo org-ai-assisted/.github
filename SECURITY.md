@@ -7,10 +7,11 @@ See the file COPYING for copying conditions.
 
 ## Reporting a Vulnerability
 
-DO NOT open a public GitHub issue. Instead:
+DO NOT open a public GitHub issue.
 
-https://www.kicksecure.com/wiki/Reporting_Bugs#Security_Vulnerabilities
+- Send an email with all details to adrelanos@kicksecure.com.
+- Please encrypt it with OpenPGP (strongly recommended, not required). Key: https://www.kicksecure.com/wiki/Main/Project_Signing_Key
 
-## Disclosure Process
+Scope, what to include, and how reports are handled:
 
-https://www.kicksecure.com/wiki/Vulnerability_Disclosure_Policy
+https://www.kicksecure.com/wiki/Vulnerability_Reporting_and_Handling_Process
